@@ -8,7 +8,7 @@ Patterns from **[Harristime.ca](https://harristime.ca/)**, a production arena-sc
 
 > **Rewritten from scratch to protect client code.** This is not the production source: names, schemas and infrastructure are replaced. Firebase sits behind small interfaces with real Firestore adapters, and the tests run against in-memory stores, so everything here runs with no credentials.
 
-Full case study: [horacioparisotto.com](https://www.horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
 
 ```bash
 (cd display && npm ci && npm test)                               # TypeScript: the screens
@@ -57,4 +57,4 @@ functions/    Python (Cloud Functions)
 
 ---
 
-Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
+Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
